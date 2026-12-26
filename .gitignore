@@ -22,3 +22,16 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# 로컬 환경 변수
+.env
+.env.*
+!.env.example
+
+# IntelliJ, Gradle 작업 파일
+.idea/
+.gradle/
+build/
+
+# Gradle Wrapper는 Git에 포함
+!/gradle/wrapper/gradle-wrapper.jar

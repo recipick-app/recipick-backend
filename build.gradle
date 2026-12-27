@@ -39,4 +39,5 @@ dependencies {
 
 tasks.named('test') {
 	useJUnitPlatform()
+	systemProperty 'spring.config.import', 'optional:file:./.env[.properties]'
 }
